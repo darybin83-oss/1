@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Мобильный башборд</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="phone">
+    <header class="topbar">
+      <div class="topbar__time" id="current-time">--:--</div>
+      <div class="topbar__icons">
+        <span class="signal" aria-hidden="true"></span>
+        <span class="wifi" aria-hidden="true"></span>
+        <span class="battery" aria-hidden="true">
+          <span class="battery__level" id="battery-level-bar"></span>
+        </span>
+      </div>
+    </header>
+
+    <section class="hero">
+      <div>
+        <p class="hero__eyebrow">Сегодня</p>
+        <h1 class="hero__title">Сфокусированный день</h1>
+        <p class="hero__subtitle" id="current-date">--</p>
+      </div>
+      <div class="hero__status" id="network-pill">
+        <span class="hero__dot"></span>
+        <span id="network-status">Онлайн</span>
+      </div>
+    </section>
+
+    <section class="stats">
+      <article class="stat-card">
+        <p class="stat-card__label">Активность</p>
+        <p class="stat-card__value" id="steps">8 420</p>
+        <p class="stat-card__meta">шагов</p>
+      </article>
+      <article class="stat-card">
+        <p class="stat-card__label">Сон</p>
+        <p class="stat-card__value" id="sleep">7ч 20м</p>
+        <p class="stat-card__meta">качество 86%</p>
+      </article>
+      <article class="stat-card stat-card--accent">
+        <p class="stat-card__label">Погода</p>
+        <p class="stat-card__value" id="weather">22°C</p>
+        <p class="stat-card__meta" id="weather-details">Ясно, лёгкий ветер</p>
+      </article>
+      <article class="stat-card">
+        <p class="stat-card__label">Фокус</p>
+        <p class="stat-card__value" id="focus">3</p>
+        <p class="stat-card__meta">задачи</p>
+      </article>
+    </section>
+
+    <section class="progress">
+      <div class="progress__header">
+        <h2>Цели дня</h2>
+        <span id="goal-progress">68%</span>
+      </div>
+      <div class="progress__bar">
+        <div class="progress__fill" id="goal-progress-bar"></div>
+      </div>
+      <p class="progress__hint">Осталось 2 активных блока</p>
+    </section>
+
+    <section class="toggles">
+      <h2>Быстрые переключатели</h2>
+      <div class="toggle-grid">
+        <button class="toggle toggle--active" data-toggle>Wi-Fi</button>
+        <button class="toggle" data-toggle>Bluetooth</button>
+        <button class="toggle" data-toggle>Не беспокоить</button>
+        <button class="toggle toggle--active" data-toggle>Тёмный режим</button>
+      </div>
+    </section>
+
+    <section class="reminders">
+      <div class="reminders__header">
+        <h2>Напоминания</h2>
+        <button class="ghost" id="add-reminder">+ добавить</button>
+      </div>
+      <ul class="reminders__list" id="reminder-list">
+        <li class="reminders__item">Созвон с командой — 14:30</li>
+        <li class="reminders__item">Прогулка — 18:00</li>
+        <li class="reminders__item">Пить воду — каждый час</li>
+      </ul>
+    </section>
+
+    <nav class="bottom-nav">
+      <button class="bottom-nav__item bottom-nav__item--active" aria-label="Главная">🏠</button>
+      <button class="bottom-nav__item" aria-label="Календарь">📆</button>
+      <button class="bottom-nav__item" aria-label="Статистика">📊</button>
+      <button class="bottom-nav__item" aria-label="Профиль">👤</button>
+    </nav>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
